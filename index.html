@@ -1,0 +1,326 @@
+<!doctype html>
+<title>Nail Atelier Privacy Policy</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbf8f3;
+    --surface: #ffffff;
+    --text: #3e3532;
+    --subtle: #8c807a;
+    --accent: #b98a83;
+    --on-accent: #ffffff;
+    --line: #e8e0d6;
+    --line-strong: #d9c4ac;
+    color-scheme: light;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17130f;
+      --surface: #221c18;
+      --text: #f3ece6;
+      --subtle: #a99d95;
+      --accent: #d3a59d;
+      --on-accent: #23160f;
+      --line: #342b25;
+      --line-strong: #4a3d34;
+      color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); }
+
+  body {
+    color: var(--text);
+    font-family: "Karla", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    padding-inline: 20px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; }
+  [hidden] { display: none !important; }
+
+  h1, h2 {
+    font-family: "Cormorant Garamond", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  a { color: var(--text); text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: currentColor; }
+
+  .page { max-width: 700px; margin-inline: auto; padding-block: 56px 96px; }
+
+  header.masthead {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; margin-bottom: 48px; flex-wrap: wrap;
+  }
+  .mark { display: flex; align-items: center; gap: 12px; }
+  .mark-glyph { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line); flex: none; }
+  .mark-name {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 21px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;
+  }
+
+  .lang-toggle { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; padding: 3px; gap: 2px; }
+  .lang-toggle button {
+    font: inherit; font-family: "Karla", sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.02em;
+    border: none; background: transparent; color: var(--subtle); padding: 6px 16px; border-radius: 999px; cursor: pointer;
+  }
+  .lang-toggle button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+
+  .titleblock h1 { font-size: clamp(32px, 5.4vw, 44px); margin: 0 0 8px; letter-spacing: 0.02em; }
+  .meta { color: var(--subtle); font-size: 14px; display: flex; gap: 14px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+
+  section.policy { margin-top: 40px; }
+  section.policy section {
+    padding-top: 40px; margin-top: 40px; border-top: 1px solid var(--line); scroll-margin-top: 24px;
+  }
+  section.policy section:first-child { border-top: none; padding-top: 0; margin-top: 40px; }
+
+  h2 { font-size: 24px; margin: 0 0 14px; display: flex; align-items: baseline; gap: 12px; }
+  h2 .num { font-family: "Karla", sans-serif; font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: 0.04em; }
+
+  section.policy p { margin: 0 0 14px; }
+  section.policy p:last-child { margin-bottom: 0; }
+  section.policy ul { margin: 0 0 14px; padding-left: 1.15em; }
+  section.policy li { margin-bottom: 8px; }
+  section.policy li:last-child { margin-bottom: 0; }
+  section.policy li strong { font-weight: 700; }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 0 0 14px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  footer.pagefoot {
+    margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--line);
+    color: var(--subtle); font-size: 13.5px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+
+  @media (max-width: 480px) { .page { padding-block: 40px 72px; } }
+</style>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="mark">
+      <img class="mark-glyph" src="icon.png" alt="">
+      <span class="mark-name">Nail Atelier</span>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language / 言語">
+      <button type="button" id="btn-ja" aria-pressed="true">日本語</button>
+      <button type="button" id="btn-en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <!-- ============================= 日本語 ============================= -->
+  <div id="lang-ja">
+
+    <div class="titleblock">
+      <h1>プライバシーポリシー</h1>
+      <div class="meta">
+        <span>最終更新日: 2026年12月7日</span>
+      </div>
+    </div>
+
+    <section class="policy">
+
+      <section id="ja-collect">
+        <h2><span class="num">01</span>収集する情報</h2>
+        <p>「Nail Atelier」（以下「本アプリ」）は、氏名・メールアドレス・位置情報などの個人情報を収集しません。アカウント登録も不要です。作ったネイルデザインや、「手で試す」で映したカメラの映像が、開発者のサーバーに送られることはありません。ただし、広告の表示のために外部のサービスを利用しており、その中で端末に関する技術的な情報が扱われることがあります。詳しくは「広告について」をご覧ください。</p>
+      </section>
+
+      <section id="ja-camera">
+        <h2><span class="num">02</span>カメラ（手で試す）</h2>
+        <p>本アプリは、カメラに映した自分の手にネイルデザインを重ねて試す「手で試す」を使うときにだけ、カメラを使用します。カメラの使用は、初めて使うときにお尋ねし、許可された場合のみ行います。</p>
+        <p>手や指の位置の検出は、Apple社のiPhoneに標準で入っている機能（Vision）を使い、すべてお使いの端末の中で行います。カメラの映像は、画面に表示するためだけに使い、写真や動画として保存したり、開発者や第三者に送ったりすることはありません。</p>
+        <p>カメラの許可は、iPhoneの「設定」→「Nail Atelier」→「カメラ」からいつでも変更できます。</p>
+      </section>
+
+      <section id="ja-photos">
+        <h2><span class="num">03</span>写真への保存</h2>
+        <p>「画像として写真に保存」などを押したときは、デザインしたネイルの画像を、iPhoneの「写真」アプリに保存します。写真ライブラリへの追加の許可は、初めて保存するときにお尋ねします。本アプリが、写真ライブラリの写真を読み取ることはありません。</p>
+        <p>保存した画像の取り扱いは、Apple社の「写真」アプリ（iCloud写真を使っている場合はiCloud）に従います。</p>
+      </section>
+
+      <section id="ja-ads">
+        <h2><span class="num">04</span>広告について</h2>
+        <p>本アプリは、無料でご利用いただくために、Google社が提供する広告配信サービス「Google AdMob」を使用して、トップ画面と「保存したデザイン」の画面にバナー広告を表示しています。また、「手で試す」・デザインの保存・画像の保存の前に「広告を見る」を選んだときは、リワード動画広告を表示します（最後まで見ると、1時間のあいだ、これらの機能を何回でも使えるようになります）。</p>
+        <p>AdMobは、広告の配信・不正防止・利用状況の把握のために、端末に関する情報（広告の識別子を除く端末の情報、おおよその位置情報など）や、広告の表示・タップの履歴などの技術的な情報を取得することがあります。作ったデザインやカメラの映像が、広告に使われることはありません。</p>
+        <p>本アプリは、他社のアプリやWebサイトをまたいだトラッキング（追跡）の許可をお尋ねしておらず、Apple社の広告の識別子（IDFA）を使用しません。そのため、あなたの興味・関心に基づかない広告が表示されます。</p>
+        <p>「プレミアムプラン」を購入した場合は、広告を表示しません。</p>
+        <div class="card">
+          <p>AdMobによる情報の取り扱いの詳細は、Google社のプライバシーポリシーをご確認ください。<br><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+        </div>
+      </section>
+
+      <section id="ja-purchase">
+        <h2><span class="num">05</span>アプリ内課金</h2>
+        <p>本アプリでは、買い切りのアプリ内課金「プレミアムプラン」を販売しています。購入の手続きと支払いは、すべてApple社のApp Storeが行います。本アプリや開発者が、クレジットカードなどの支払い情報や、Apple IDの情報を受け取ることはありません。</p>
+        <p>購入済みかどうかは、Apple社の仕組み（StoreKit）で確認し、その結果（購入済みかどうか）だけを端末内に保存します。購入の履歴や支払いの取り扱いは、Apple社のプライバシーポリシーに従います。</p>
+      </section>
+
+      <section id="ja-storage">
+        <h2><span class="num">06</span>端末内に保存されるデータ</h2>
+        <p>次の情報は、お使いの端末内にのみ保存されます。インターネットを介した開発者のサーバーへの送信は行われず、開発者を含め、ユーザー以外の誰も見ることはできません。</p>
+        <ul>
+          <li><strong>保存したデザイン</strong> — ネイルの形・色・質感・パーツなどの設定、画像の背景、デザインの名前、作成・更新日時</li>
+          <li><strong>「手で試す」の調整</strong> — ネイルの位置や大きさの調整</li>
+          <li><strong>広告の表示に使う情報</strong> — 機能が使える期限（動画広告を見てから1時間）</li>
+          <li><strong>購入の状態</strong> — 「プレミアムプラン」を購入済みかどうか</li>
+          <li><strong>アプリの設定</strong> — テーマカラーなど</li>
+        </ul>
+        <p>デザインは、「保存したデザイン」からいつでも削除できます。アプリを削除すると、これらのデータはすべて消去されます。なお、iPhoneのバックアップ（iCloudバックアップなど）を有効にしている場合、これらのデータがバックアップに含まれることがあります。バックアップの取り扱いはApple社が行います。</p>
+      </section>
+
+      <section id="ja-children">
+        <h2><span class="num">07</span>子どものプライバシー</h2>
+        <p>本アプリ自体は個人情報を収集しません。ただし、広告表示のためにGoogle AdMobを使用しているため、お子様が利用される場合は、保護者の方が本ポリシー（特に「広告について」）の内容を事前にご確認いただくことをおすすめします。本アプリは子どもを主な対象として作られたものではありません。</p>
+      </section>
+
+      <section id="ja-changes">
+        <h2><span class="num">08</span>ポリシーの変更</h2>
+        <p>本ポリシーの内容は、法令の変更やアプリの機能追加に応じて更新されることがあります。重要な変更がある場合は、このページ上の「最終更新日」を更新してお知らせします。</p>
+      </section>
+
+      <section id="ja-contact">
+        <h2><span class="num">09</span>お問い合わせ</h2>
+        <p>本ポリシーについてご質問がある場合は、下記までご連絡ください。</p>
+        <p><a href="mailto:app.contact001@gmail.com">app.contact001@gmail.com</a></p>
+      </section>
+
+    </section>
+
+    <footer class="pagefoot">
+      <span>© 2026 Nail Atelier</span>
+      <span><a href="support.html">サポート</a> ・ app.contact001@gmail.com</span>
+    </footer>
+
+  </div>
+
+  <!-- ============================= English ============================= -->
+  <div id="lang-en" hidden>
+
+    <div class="titleblock">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <span>Last updated: December 7, 2026</span>
+      </div>
+    </div>
+
+    <section class="policy">
+
+      <section id="en-collect">
+        <h2><span class="num">01</span>Information We Collect</h2>
+        <p>Nail Atelier (the "app") does not collect personal information such as your name, email address, or location, and no account is required. The nail designs you create and the camera image used for "Try on" are never sent to the developer's servers. However, the app uses an outside service to show ads, and it may handle technical information about your device. See "Advertising" below for details.</p>
+      </section>
+
+      <section id="en-camera">
+        <h2><span class="num">02</span>Camera (Try On)</h2>
+        <p>The app uses the camera only when you use "Try on", which lays your nail design over your own hand as seen by the camera. The app asks for permission the first time and uses the camera only if you allow it.</p>
+        <p>Your hand and finger positions are detected entirely on your device, using Vision, a feature built into iPhone by Apple. The camera image is used only to show it on screen. It is never saved as a photo or video, and never sent to the developer or to third parties.</p>
+        <p>You can change camera access at any time in the iPhone Settings app under Nail Atelier &rarr; Camera.</p>
+      </section>
+
+      <section id="en-photos">
+        <h2><span class="num">03</span>Saving to Photos</h2>
+        <p>When you tap an option such as "Save as image to Photos", an image of your nail design is saved to the iPhone Photos app. The app asks for permission to add to your photo library the first time you save. The app never reads the photos in your library.</p>
+        <p>Saved images are handled by Apple's Photos app (and iCloud, if you use iCloud Photos).</p>
+      </section>
+
+      <section id="en-ads">
+        <h2><span class="num">04</span>Advertising</h2>
+        <p>To keep the app free, it uses Google AdMob, an advertising service provided by Google, to show banner ads on the top screen and the "Saved designs" screen. If you choose "Watch ad" before trying on, saving a design or saving an image, it also shows a rewarded video ad (watching it to the end lets you use these features as many times as you like for 1 hour).</p>
+        <p>AdMob may collect technical information, such as information about your device (other than the advertising identifier), approximate location, and the history of ads shown and tapped, in order to deliver ads, prevent fraud, and measure usage. Your designs and the camera image are never used for ads.</p>
+        <p>The app does not ask for permission to track you across other companies' apps and websites, and does not use Apple's advertising identifier (IDFA). You will therefore see ads that are not based on your interests.</p>
+        <p>If you purchase the "Premium plan", the app shows no ads.</p>
+        <div class="card">
+          <p>For details on how AdMob handles information, please see Google's Privacy Policy.<br><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+        </div>
+      </section>
+
+      <section id="en-purchase">
+        <h2><span class="num">05</span>In-App Purchase</h2>
+        <p>The app offers a one-time in-app purchase, the "Premium plan". Purchases and payments are handled entirely by Apple's App Store. Neither the app nor the developer receives your payment information, such as credit card details, or your Apple Account information.</p>
+        <p>The app checks whether you have purchased it using Apple's system (StoreKit) and stores only the result (whether it has been purchased) on your device. Your purchase history and payments are handled according to Apple's Privacy Policy.</p>
+      </section>
+
+      <section id="en-storage">
+        <h2><span class="num">06</span>Data Stored on Your Device</h2>
+        <p>The following information is stored only on your device. It is never sent to the developer's servers over the internet, and no one but you, including the developer, can see it.</p>
+        <ul>
+          <li><strong>Saved designs</strong> &mdash; nail shape, color, texture and parts settings, image backgrounds, design names, and the dates they were created and updated</li>
+          <li><strong>Try-on adjustments</strong> &mdash; the position and size adjustments of the nails</li>
+          <li><strong>Ad information</strong> &mdash; when your feature access ends (1 hour after watching a video ad)</li>
+          <li><strong>Purchase status</strong> &mdash; whether you have purchased the "Premium plan"</li>
+          <li><strong>App settings</strong> &mdash; such as the theme color</li>
+        </ul>
+        <p>You can delete designs from "Saved designs" at any time. Deleting the app removes all of this data. If iPhone backup (such as iCloud Backup) is turned on, this data may be included in your backup, which is handled by Apple.</p>
+      </section>
+
+      <section id="en-children">
+        <h2><span class="num">07</span>Children's Privacy</h2>
+        <p>The app itself does not collect personal information. However, because it uses Google AdMob to show ads, we recommend that parents review this policy (especially "Advertising") before a child uses the app. The app is not designed primarily for children.</p>
+      </section>
+
+      <section id="en-changes">
+        <h2><span class="num">08</span>Changes to This Policy</h2>
+        <p>This policy may be updated in response to changes in law or new app features. If there is an important change, we will update the "Last updated" date on this page.</p>
+      </section>
+
+      <section id="en-contact">
+        <h2><span class="num">09</span>Contact</h2>
+        <p>If you have any questions about this policy, please contact us at:</p>
+        <p><a href="mailto:app.contact001@gmail.com">app.contact001@gmail.com</a></p>
+      </section>
+
+    </section>
+
+    <footer class="pagefoot">
+      <span>© 2026 Nail Atelier</span>
+      <span><a href="support.html">Support</a> ・ app.contact001@gmail.com</span>
+    </footer>
+
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    var ja = document.getElementById('lang-ja');
+    var en = document.getElementById('lang-en');
+    var btnJa = document.getElementById('btn-ja');
+    var btnEn = document.getElementById('btn-en');
+
+    function show(lang) {
+      var isJa = lang === 'ja';
+      ja.hidden = !isJa;
+      en.hidden = isJa;
+      btnJa.setAttribute('aria-pressed', String(isJa));
+      btnEn.setAttribute('aria-pressed', String(!isJa));
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('nailatelier-privacy-lang', lang); } catch (e) {}
+    }
+
+    btnJa.addEventListener('click', function () { show('ja'); });
+    btnEn.addEventListener('click', function () { show('en'); });
+
+    var saved = null;
+    try { saved = localStorage.getItem('nailatelier-privacy-lang'); } catch (e) {}
+    if (location.hash.indexOf('#en') === 0 || saved === 'en' || (!saved && !/^ja/i.test(navigator.language || ''))) {
+      show('en');
+    } else {
+      show('ja');
+    }
+  })();
+</script>
